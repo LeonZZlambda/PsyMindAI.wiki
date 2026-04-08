@@ -1,10 +1,10 @@
-# 🧠 Gerenciamento de Estado
+# Gerenciamento de Estado
 
 O PsyMindAI abandona o Redux ou Redux-Toolkit para ser o mais leve possível e, por padrão, utiliza a **React Context API** (`useContext` hook) de modo modular. 
 
 A centralização e as "fontes da verdade" do projeto residem majoritariamente na pasta `src/context/` ou, em alguns casos, serviços utilitários em `src/services/`.
 
-### 🗂️ Estrutura de Contextos
+### Estrutura de Contextos
 
 Existem as seguintes *Providers* encadeadas de forma hierárquica na `src/main.jsx`:
 

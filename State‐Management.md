@@ -14,7 +14,7 @@ Existem as seguintes *Providers* encadeadas de forma hierárquica na `src/main.j
 *   **`SoundContext`**: Gera e reproduz arquivos sonoros programáticos ou trilhas para ambiente (Sinos, *White Noise*, Sons da natureza).
 *   **`EmotionalJournalContext`** / **`MoodContext`**: Contextos isolados específicos de funcionalidades e persistência paralela em `localStorage`, permitindo visualização de histórico de dias passados.
 
-## 💾 Persistência de Dados e Storage
+## Persistência de Dados e Storage
 
 Neste aplicativo *client-side-only*, **todas** as interações persistentes sobrevivem a *refreshes* devido à pasta de utilidade `src/services/storage/`.
 
